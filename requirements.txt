@@ -1,0 +1,9 @@
+boto3>=1.34
+botocore>=1.34
+msal>=1.28
+requests>=2.31
+python-dotenv>=1.0
+tqdm>=4.66
+
+# Optional: use these only if you still rely on the SharePoint REST client (not needed for Graph)
+# Office365-REST-Python-Client>=2.5.14
